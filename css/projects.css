@@ -1,0 +1,101 @@
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.project-card {
+    background: linear-gradient(145deg, #ffffff, #f9f9fb);
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.8s ease-out both;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+.project-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.project-card h3 i {
+    color: #2575fc;
+    font-size: 1.8rem;
+}
+
+.project-description {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.project-buttons {
+    display: flex;
+    justify-content: center; 
+    gap: 10px; 
+    margin-top: 15px;
+}
+
+.project-buttons a {
+    text-decoration: none;
+    background: #b48cdd;
+    color: #000000;
+    padding: 10px 25px; 
+    border-radius: 50px;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-buttons a:hover {
+    background: #6a11cb;
+    transform: scale(1.05);
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.skill-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 50px;
+        transition: transform 0.2s ease;
+}
+
+.skill-logo {
+    width: 60px;
+    height: 70px;
+    object-fit: contain;
+}

@@ -1,0 +1,67 @@
+#techsGrid, #toolsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+    align-items: center;
+}
+
+.skill-box {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 2rem;
+    color: #444;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+
+.skill-box::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1f2937;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, bottom 0.3s ease;
+    white-space: nowrap;
+}
+
+.skill-box:hover::after {
+    opacity: 1;
+    bottom: -45px;
+}
+
+.skill-box:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.tech-js { background: linear-gradient(135deg, #f0db4f, #323330); color: #323330; }
+.tech-html { background: linear-gradient(135deg, #aa7e5a, #55392d); color: #fff; }
+.tech-css { background: linear-gradient(135deg, #9a20a5, #2965f1); color: #fff; }
+.tech-node { background: linear-gradient(135deg, #e7b3e7, #813f09); color: #fff; }
+.tech-express { background: linear-gradient(135deg, #000000, #555555); color: #fff; }
+
+.tool-render { background: linear-gradient(135deg, #e6b6ba, #8f7f69); color: #b69090; }
+.tool-git { background: linear-gradient(135deg, #b0ccac, #807a78); color: #443f3f; }
+
+.skill-box i {
+    transition: transform 0.3s ease;
+}
+
+.skill-box:hover i {
+    transform: rotate(15deg) scale(1.2);
+}
